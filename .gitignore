@@ -1,2 +1,4 @@
 /tests
 /docs
+/web/src/**/*.test.ts
+AGENTS.md

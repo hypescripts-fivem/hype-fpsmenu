@@ -24,7 +24,7 @@ return {
     -- 'best' leaves the game exactly as the server made it.
     DefaultPreset = 'best',
 
-    -- "Clear memory by itself": minutes between two cleanups.
+    -- "Clean up by itself": minutes between two cleanups of broken glass.
     CleanupMinutes = 10,
 
     -- Message that offers the "Most FPS" preset.

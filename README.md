@@ -23,7 +23,7 @@ Oyuncu tuşları Ayarlar > Tuş Atamaları > FiveM bölümünden değiştirebili
 | `CounterDefault` | Sayaç yeni oyuncularda açık mı |
 | `PrimaryColor` | Ana renk. Geçersiz değerde varsayılan sarı kullanılır. |
 | `DefaultPreset` | Yeni oyuncuların hazır ayarı. `'best'` oyunda hiçbir şeyi değiştirmez. |
-| `CleanupMinutes` | Bellek temizliğinin aralığı |
+| `CleanupMinutes` | Kırık camların kaç dakikada bir silineceği |
 | `Warning` | Düşük FPS uyarısının eşiği, süresi ve tuşları |
 | `Presets` | Hazır ayarların değerleri |
 
@@ -51,6 +51,5 @@ Renk filtresi ve güneş parlamasının değerleri `config/visuals.lua`, trafik 
 - "Kan ve mermi izleri" kapalıyken decal kullanan diğer scriptlerin çizimleri de görünmez.
 - Hazır ayarların altındaki FPS, oyuncunun o ayarda ölçülen kendi ortalamasıdır. Ölçüm yaklaşık 35 saniye sürer.
 
-## Testler
-Resource klasöründe `lua tests/settings_test.lua` (aynı şekilde `monitor`, `effects`, `density`, `main`, `server`), `web` klasöründe `pnpm test`.
-Tarayıcı önizlemesi: `pnpm dev`, ardından `?view=game` veya `?tab=graphics&lang=tr&color=1E3A8A`.
+## Geliştirme
+Tarayıcı önizlemesi: `web` klasöründe `pnpm dev`, ardından `?view=game` veya `?tab=graphics&lang=tr&color=1E3A8A`.
