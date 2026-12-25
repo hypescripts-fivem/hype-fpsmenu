@@ -6,7 +6,7 @@ return {
             Description = 'Open the FPS menu',
             -- Default key, e.g. 'F7'. Leave empty for no key.
             -- Players can change it in Settings > Key Bindings > FiveM.
-            Key = '',
+            Key = 'F7',
         },
         Counter = {
             Name = 'fpscounter',
