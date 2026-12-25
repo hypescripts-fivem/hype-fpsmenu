@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/asset/thumbnail-1920x1080.png" alt="hype-fpsmenu" width="100%">
+<img src=".github/assets/thumbnail-1920x1080.png" alt="hype-fpsmenu" width="100%">
 
 # hype-fpsmenu
 
